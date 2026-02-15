@@ -7,6 +7,7 @@ const Disclaimer = () => {
     <>
       <Navbar />
       <section className="about">
+        
         <h1>Disclaimer – Official HSRP | hsrp number plate online</h1>
         <p>
           Official HSRP is an independent online service provider offering
