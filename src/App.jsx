@@ -4,7 +4,7 @@ import About from "./pages/About";
 import Faq from "./pages/Faq";
 import ServiceForm from "./pages/ServiceForm";
 import Thankyou from "./pages/Thankyou";
-import Disclaimer from "./pages/disclaimer";
+import Disclaimer from "./pages/Disclaimer";
 import Privacy from "./pages/Privacy";
 import SafeAndSecure from "./pages/SafeAndSecure";
 import Cancellation from "./pages/Cancellation";
